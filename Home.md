@@ -1,0 +1,3 @@
+Welcome to my reverse engineering attempts for the Minehut Panel. I primarily aim to document the various services provided to the console, like the dialog service, and the server service.
+
+I hope for this information to be used most in Chrome extensions, because that's what'll make the Minehut Panel best. Chrome extensions are the way to go if we're depending on features from Minehut. Admins are too unreliable.
